@@ -1,272 +1,285 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ashiqur Rahman | Contact</title>
-  <style>
-    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
-    * { margin:0; padding:0; box-sizing:border-box; font-family:'Poppins', sans-serif; }
-
-    body {
-      background: linear-gradient(-45deg, #667eea, #764ba2, #6B73FF, #000DFF);
-      background-size: 400% 400%;
-      animation: gradientBG 10s ease infinite;
-      min-height: 100vh;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      color: white;
-      padding: 20px;
-    }
-
-    @keyframes gradientBG {
-      0% { background-position: 0% 50%; }
-      50% { background-position: 100% 50%; }
-      100% { background-position: 0% 50%; }
-    }
-
-    nav {
-      position: fixed;
-      top: 0;
-      width: 100%;
-      padding: 15px 0;
-      background: rgba(0,0,0,0.2);
-      backdrop-filter: blur(10px);
-      display: flex;
-      justify-content: center;
-      gap: 40px;
-      box-shadow: 0 4px 15px rgba(0,0,0,0.3);
-    }
-
-    nav a {
-      color: #fff;
-      text-decoration: none;
-      font-weight: 600;
-      font-size: 1.1rem;
-      position: relative;
-      transition: 0.3s;
-    }
-
-    nav a::after {
-      content: '';
-      position: absolute;
-      width: 0%;
-      height: 3px;
-      left: 0;
-      bottom: -5px;
-      background: #ffd6ff;
-      transition: 0.3s;
-      border-radius: 2px;
-    }
-
-    nav a:hover::after { width:100%; }
-    nav a:hover { color:#ffd6ff; text-shadow:0 0 10px #ffd6ff; }
-
-    /* Dark Mode Styles */
-    body.dark-mode {
-      background: #121212;
-      color: white;
-    }
-
-    /* Custom Toggle Styles */
-    .toggle-container {
-      position: fixed;
-      top: 20px;
-      right: 20px;
-      display: flex;
-      align-items: center;
-      cursor: pointer;
-      background-color: #fff;
-      padding: 7px;
-      border-radius: 25px;
-      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
-      z-index: 1000;
-    }
-
-    .toggle {
-      position: relative;
-      width: 50px;
-      height: 30px;
-      background-color: #ddd;
-      border-radius: 50px;
-      transition: background-color 0.3s ease;
-    }
-
-    .toggle:before {
-      content: "";
-      position: absolute;
-      top: 4px;
-      left: 4px;
-      width: 22px;
-      height: 22px;
-      background-color: #fff;
-      border-radius: 50%;
-      transition: 0.3s ease;
-    }
-
-    .toggle-container.active .toggle {
-      background-color: #8c8c8c; 
-    }
-
-    .toggle-container.active .toggle:before {
-      transform: translateX(20px); 
-    }
-
-    /* Contact Form Container */
-    .container {
-      background: rgba(255,255,255,0.05);
-      padding: 40px;
-      border-radius: 15px;
-      backdrop-filter: blur(10px);
-      box-shadow: 0 8px 20px rgba(0,0,0,0.3);
-      max-width: 500px;
-      width: 100%;
-      margin-top: 100px;
-    }
-
-    h1 { text-align:center; margin-bottom: 30px; }
-
-    input, textarea {
-      width: 100%;
-      padding: 12px;
-      margin: 10px 0;
-      border-radius: 8px;
-      border: none;
-      outline: none;
-      font-size: 1rem;
-      transition: 0.3s;
-    }
-
-    input:focus, textarea:focus {
-      outline: none;
-      border: 2px solid #ffd6ff;
-    }
-
-    textarea { resize: vertical; height: 120px; }
-
-    .btn {
-      background: #fff;
-      color: #764ba2;
-      padding: 12px 30px;
-      border-radius: 30px;
-      font-weight: 600;
-      border: none;
-      cursor: pointer;
-      transition: 0.3s;
-      display: block;
-      margin: 20px auto 0 auto;
-    }
-
-    .btn:hover {
-      background: #ffedfa;
-      transform: scale(1.05);
-      box-shadow: 0 6px 15px rgba(255,255,255,0.4);
-    }
-
-    #successMessage {
-      text-align: center;
-      margin-top: 15px;
-      color: #00ffb0;
-      font-weight: 600;
-      display: none;
-    }
-
-    /* Responsive Design */
-    @media (max-width: 600px) {
-      nav {
-        flex-direction: column;
-        gap: 20px;
-      }
-
-      .container {
-        padding: 20px;
-        margin-top: 50px;
-      }
-    }
-
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ashiqur Rahman | Contact</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(-45deg, #667eea, #764ba2, #6B73FF, #000DFF);
+            background-size: 400% 400%;
+            animation: gradientBG 10s ease infinite;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            padding: 20px;
+        }
+        
+        @keyframes gradientBG {
+            0% {
+                background-position: 0% 50%;
+            }
+            50% {
+                background-position: 100% 50%;
+            }
+            100% {
+                background-position: 0% 50%;
+            }
+        }
+        /* Floating menu buttons */
+        
+        .menu {
+            position: absolute;
+            top: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            gap: 30px;
+            z-index: 100;
+        }
+        
+        .menu a {
+            display: inline-block;
+            padding: 15px 25px;
+            background: rgba(0, 0, 0, 0.5);
+            color: #fff;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1rem;
+            border-radius: 30px;
+            transition: 0.3s;
+            position: relative;
+        }
+        /* Hover effect for the menu items */
+        
+        .menu a:hover {
+            color: #ffd6ff;
+            text-shadow: 0 0 10px #ffd6ff, 0 0 20px #ffd6ff;
+        }
+        /* Dark Mode Styles */
+        
+        body.dark-mode {
+            background: #121212;
+            color: white;
+        }
+        /* Custom Toggle Styles */
+        
+        .toggle-container {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            display: flex;
+            align-items: center;
+            cursor: pointer;
+            background-color: #fff;
+            padding: 7px;
+            border-radius: 25px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+            z-index: 1000;
+        }
+        
+        .toggle {
+            position: relative;
+            width: 50px;
+            height: 30px;
+            background-color: #ddd;
+            border-radius: 50px;
+            transition: background-color 0.3s ease;
+        }
+        
+        .toggle:before {
+            content: "";
+            position: absolute;
+            top: 4px;
+            left: 4px;
+            width: 22px;
+            height: 22px;
+            background-color: #fff;
+            border-radius: 50%;
+            transition: 0.3s ease;
+        }
+        
+        .toggle-container.active .toggle {
+            background-color: #8c8c8c;
+        }
+        
+        .toggle-container.active .toggle:before {
+            transform: translateX(20px);
+        }
+        /* Contact Form Container */
+        
+        .container {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 40px;
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+            max-width: 500px;
+            width: 100%;
+            margin-top: 100px;
+        }
+        
+        h1 {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        
+        input,
+        textarea {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border-radius: 8px;
+            border: none;
+            outline: none;
+            font-size: 1rem;
+            transition: 0.3s;
+        }
+        
+        input:focus,
+        textarea:focus {
+            outline: none;
+            border: 2px solid #ffd6ff;
+        }
+        
+        textarea {
+            resize: vertical;
+            height: 120px;
+        }
+        
+        .btn {
+            background: #fff;
+            color: #764ba2;
+            padding: 12px 30px;
+            border-radius: 30px;
+            font-weight: 600;
+            border: none;
+            cursor: pointer;
+            transition: 0.3s;
+            display: block;
+            margin: 20px auto 0 auto;
+        }
+        
+        .btn:hover {
+            background: #ffedfa;
+            transform: scale(1.05);
+            box-shadow: 0 6px 15px rgba(255, 255, 255, 0.4);
+        }
+        
+        #successMessage {
+            text-align: center;
+            margin-top: 15px;
+            color: #00ffb0;
+            font-weight: 600;
+            display: none;
+        }
+        /* Responsive Design */
+        
+        @media (max-width: 600px) {
+            nav {
+                flex-direction: column;
+                gap: 20px;
+            }
+            .container {
+                padding: 20px;
+                margin-top: 50px;
+            }
+        }
+    </style>
 </head>
+
 <body>
 
-  <!-- Dark Mode Toggle Switch -->
-  <div id="darkModeToggle" class="toggle-container">
-    <div class="toggle"></div>
-  </div>
+    <!-- Dark Mode Toggle Switch -->
+    <div id="darkModeToggle" class="toggle-container">
+        <div class="toggle"></div>
+    </div>
 
-  <!-- Navbar -->
-  <nav>
-    <a href="index.html">🏠 Home</a>
-    <a href="blog.html">📝 Blog</a>
-    <a href="about.html">👤 About</a>
-    <a href="contact.html">📧 Contact</a>
-  </nav>
+    <!-- Navbar -->
+    <nav class="menu">
+        <a href="index.html">🏠 Home</a>
+        <a href="blog.html">📝 Blog</a>
+        <a href="about.html">👤 About</a>
+        <a href="contact.html">📧 Contact</a>
+    </nav>
 
-  <!-- Contact Form -->
-  <div class="container">
-    <h1>Contact Me</h1>
-    <form id="contactForm" action="https://formspree.io/f/your-form-id" method="POST">
-      <input type="text" id="name" placeholder="Your Name" required>
-      <input type="email" id="email" placeholder="Your Email" required>
-      <textarea id="message" placeholder="Your Message" required></textarea>
-      <button type="submit" class="btn">Send Message</button>
-      <div id="successMessage">✅ Message Sent Successfully!</div>
-    </form>
-  </div>
+    <!-- Contact Form -->
+    <div class="container">
+        <h1>Contact Me</h1>
+        <form id="contactForm" action="https://formspree.io/f/your-form-id" method="POST">
+            <input type="text" id="name" placeholder="Your Name" required>
+            <input type="email" id="email" placeholder="Your Email" required>
+            <textarea id="message" placeholder="Your Message" required></textarea>
+            <button type="submit" class="btn">Send Message</button>
+            <div id="successMessage">✅ Message Sent Successfully!</div>
+        </form>
+    </div>
 
-  <script>
-    // Form submit interaction
-    const form = document.getElementById('contactForm');
-    const successMessage = document.getElementById('successMessage');
+    <script>
+        // Form submit interaction
+        const form = document.getElementById('contactForm');
+        const successMessage = document.getElementById('successMessage');
 
-    form.addEventListener('submit', function(e){
-      e.preventDefault();
+        form.addEventListener('submit', function(e) {
+            e.preventDefault();
 
-      // Simple validation
-      const name = document.getElementById('name').value.trim();
-      const email = document.getElementById('email').value.trim();
-      const message = document.getElementById('message').value.trim();
+            // Simple validation
+            const name = document.getElementById('name').value.trim();
+            const email = document.getElementById('email').value.trim();
+            const message = document.getElementById('message').value.trim();
 
-      if(name === '' || email === '' || message === '') {
-        alert('Please fill in all fields.');
-        return;
-      }
+            if (name === '' || email === '' || message === '') {
+                alert('Please fill in all fields.');
+                return;
+            }
 
-      // Show success message
-      successMessage.style.display = 'block';
+            // Show success message
+            successMessage.style.display = 'block';
 
-      // Clear form after submission
-      form.reset();
+            // Clear form after submission
+            form.reset();
 
-      // Hide message after 3 seconds
-      setTimeout(() => successMessage.style.display = 'none', 3000);
-    });
-  </script>
+            // Hide message after 3 seconds
+            setTimeout(() => successMessage.style.display = 'none', 3000);
+        });
+    </script>
 
-  <script>
-    // JavaScript for Dark Mode Toggle
-    const darkModeToggle = document.getElementById('darkModeToggle');
-    const body = document.body;
+    <script>
+        // JavaScript for Dark Mode Toggle
+        const darkModeToggle = document.getElementById('darkModeToggle');
+        const body = document.body;
 
-    // Check if dark mode is enabled in localStorage
-    if (localStorage.getItem('darkMode') === 'enabled') {
-      body.classList.add('dark-mode');
-      darkModeToggle.classList.add('active');  // Make the toggle active
-    }
+        // Check if dark mode is enabled in localStorage
+        if (localStorage.getItem('darkMode') === 'enabled') {
+            body.classList.add('dark-mode');
+            darkModeToggle.classList.add('active'); // Make the toggle active
+        }
 
-    // Toggle Dark Mode
-    darkModeToggle.addEventListener('click', () => {
-      body.classList.toggle('dark-mode');
-      darkModeToggle.classList.toggle('active');
+        // Toggle Dark Mode
+        darkModeToggle.addEventListener('click', () => {
+            body.classList.toggle('dark-mode');
+            darkModeToggle.classList.toggle('active');
 
-      // Save preference to localStorage
-      if (body.classList.contains('dark-mode')) {
-        localStorage.setItem('darkMode', 'enabled');
-      } else {
-        localStorage.setItem('darkMode', 'disabled');
-      }
-    });
-  </script>
+            // Save preference to localStorage
+            if (body.classList.contains('dark-mode')) {
+                localStorage.setItem('darkMode', 'enabled');
+            } else {
+                localStorage.setItem('darkMode', 'disabled');
+            }
+        });
+    </script>
 
 </body>
+
 </html>
