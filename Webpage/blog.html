@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog - Ashiqur Rahman</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap');
+    
+    /* Resetting some default styles */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Roboto', sans-serif;
+    }
+
+    /* Body styles */
+    body {
+      background-color: #121212; /* Dark background for consistency */
+      color: white;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 0 20px;
+    }
+
+    /* Navbar Styling */
+    nav {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      padding: 15px 0;
+      background: rgba(0, 0, 0, 0.5);
+      backdrop-filter: blur(10px);
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+      z-index: 1000;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1.2rem;
+      position: relative;
+      padding: 15px 30px;
+      border-radius: 30px;
+      background-color: #1a1a1a;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #ffd6ff;
+      text-shadow: 0 0 10px #ffd6ff, 0 0 20px #ffd6ff;
+      background-color: #3e3e3e;
+    }
+
+    /* Active page style */
+    nav a.active {
+      color: #ffd6ff;
+      text-shadow: 0 0 15px #ffd6ff;
+      background-color: #3e3e3e;
+    }
+
+    /* Blog container */
+    .container {
+      max-width: 900px;
+      margin-top: 100px;
+      padding: 20px;
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 10px;
+      box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.3);
+      width: 100%;
+      text-align: left;
+    }
+
+    h2 {
+      margin-bottom: 10px;
+      font-size: 2rem;
+      font-weight: 700;
+      color: #ffd6ff;
+      transition: color 0.3s ease;
+    }
+
+    .blog-post {
+      margin-bottom: 30px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid #444;
+    }
+
+    .blog-post h2:hover {
+      color: #00adb5; /* Light up the title on hover */
+    }
+
+    .blog-post small {
+      display: block;
+      margin-bottom: 10px;
+      color: #777;
+    }
+
+    .blog-post p {
+      font-size: 1rem;
+      color: #bbb;
+      line-height: 1.6;
+    }
+
+    /* Dark Mode Styles */
+    body.dark-mode {
+      background-color: #121212;
+      color: white;
+    }
+
+    /* Custom Toggle Switch Styles */
+    .toggle-container {
+      position: fixed;
+      top: 20px;
+      right: 20px;
+      display: flex;
+      align-items: center;
+      cursor: pointer;
+      background-color: #fff;
+      padding: 7px;
+      border-radius: 25px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+      z-index: 1000; /* Ensure it's above other content */
+    }
+
+    /* The toggle itself */
+    .toggle {
+      position: relative;
+      width: 50px;
+      height: 30px;
+      background-color: #ddd;
+      border-radius: 50px;
+      transition: background-color 0.3s ease;
+    }
+
+    .toggle:before {
+      content: "";
+      position: absolute;
+      top: 4px;
+      left: 4px;
+      width: 22px;
+      height: 22px;
+      background-color: #fff;
+      border-radius: 50%;
+      transition: 0.3s ease;
+    }
+
+    .toggle-container.active .toggle {
+      background-color: #8c8c8c;  /* Ash gray color */
+    }
+
+    .toggle-container.active .toggle:before {
+      transform: translateX(20px); /* Move the circle to the right */
+    }
+
+    /* Mobile responsiveness */
+    @media (max-width: 768px) {
+      nav {
+        flex-direction: column;
+        gap: 20px;
+      }
+
+      .menu {
+        gap: 10px;
+      }
+
+      .container {
+        padding: 20px;
+        margin-top: 50px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Dark Mode Toggle Switch -->
+  <div id="darkModeToggle" class="toggle-container">
+    <div class="toggle"></div>
+  </div>
+
+  <!-- Menu buttons -->
+  <div class="menu">
+    <a href="index.html">🏠 Home</a>
+    <a href="blog.html" class="active">📝 Blog</a>
+    <a href="about.html">👤 About</a>
+    <a href="contact.html">📧 Contact</a>
+  </div>
+
+  <!-- Main Content -->
+  <div class="container">
+    <h2>Recent Posts</h2>
+
+    <div class="blog-post">
+      <h2>Building My AI-Powered Delivery Drone 🚀</h2>
+      <small>Posted on October 2, 2025</small>
+      <p>In this post, I share how I designed a smart autonomous drone capable of delivering packages using AI vision and GPS. It’s a combination of engineering, innovation, and a lot of debugging!</p>
+    </div>
+
+    <div class="blog-post">
+      <h2>My Journey into Embedded Systems 💡</h2>
+      <small>Posted on September 20, 2025</small>
+      <p>Starting with microcontrollers like Arduino and STM32, I’ve learned how embedded systems power modern devices — from robots to IoT gadgets. Here’s how I got started and what I’ve learned so far.</p>
+    </div>
+
+    <div class="blog-post">
+      <h2>Why Every Engineer Should Try a Capstone Project</h2>
+      <small>Posted on August 28, 2025</small>
+      <p>Working on a capstone project taught me more than any classroom lecture. It’s a real-world challenge that pushes you to solve problems creatively, collaborate, and build something meaningful.</p>
+    </div>
+  </div>
+
+  <script>
+    // JavaScript for Dark Mode Toggle
+    const darkModeToggle = document.getElementById('darkModeToggle');
+    const body = document.body;
+
+    // Check if dark mode is enabled in localStorage
+    if (localStorage.getItem('darkMode') === 'enabled') {
+      body.classList.add('dark-mode');
+      darkModeToggle.classList.add('active');  // Make the toggle active
+    }
+
+    // Toggle Dark Mode
+    darkModeToggle.addEventListener('click', () => {
+      body.classList.toggle('dark-mode');
+      darkModeToggle.classList.toggle('active');
+
+      // Save preference to localStorage
+      if (body.classList.contains('dark-mode')) {
+        localStorage.setItem('darkMode', 'enabled');
+      } else {
+        localStorage.setItem('darkMode', 'disabled');
+      }
+    });
+  </script>
+
+</body>
+</html>
